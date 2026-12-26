@@ -1,0 +1,307 @@
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}</style><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1d6fa5"><link rel="icon" href="icon-192.png"></head><body><title>رحلة سليم في الإنجليزية</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="لعبة تعليم إنجليزية للأطفال بالعربية: 60 درسًا بالصوت والصور، ألعاب توصيل وتهجئة وتكوين جمل وقصص قصيرة ونجوم. English learning game for Arabic-speaking kids.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap">
+<style>
+/* journey path: each month is a stretch of stepping stones, lessons open one game at a time */
+:root{--bg:#eaf6fb;--card:#fff;--ink:#17324d;--mute:#5b7186;--line:#cfe3ee;--sun:#ffc43d;--go:#1f9d63;--no:#d6455d;--m:#1d6fa5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1d2b;--card:#19293a;--ink:#eaf3fa;--mute:#a3b8ca;--line:#2e455a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1d2b;--card:#19293a;--ink:#eaf3fa;--mute:#a3b8ca;--line:#2e455a;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.6 "Baloo Bhaijaan 2",Tahoma,sans-serif}
+.wrap{max-width:640px;margin:auto;padding-block:14px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:1.7rem;margin:6px 0;line-height:1.3}h2{font-size:1.25rem;margin:18px 0 8px}
+.en{font-family:Andika,"Comic Sans MS",sans-serif;direction:ltr;unicode-bidi:isolate}
+button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:16px;padding:8px 14px;cursor:pointer}
+button:active{transform:translateY(2px)}button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+button:disabled{cursor:default}
+.pri{background:var(--sun);border-color:#d99a0b;color:#3b2a00;font-weight:800;font-size:1.15rem;width:100%;margin-top:14px}
+.top{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.chip{background:var(--card);border-radius:99px;padding:2px 14px;border:2px solid var(--line)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.tabs button[aria-pressed=true]{background:var(--m);border-color:var(--m);color:#fff}
+.path{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.stone{aspect-ratio:1;max-width:100%;border-radius:50%;padding:0;font-size:1.5rem;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;min-width:0}
+.stone:nth-child(even){transform:translateY(10px)}
+.stone small{font-size:.65rem;color:var(--sun);letter-spacing:-1px;min-height:1em;text-shadow:0 0 2px #0008}
+.stone.next{border-color:var(--sun);box-shadow:0 0 0 4px var(--sun)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.row button{flex:1;min-width:130px}
+.card{background:var(--card);border-radius:24px;border:2px solid var(--line);padding:18px;text-align:center}
+.big{font-size:5rem;line-height:1.2}.word{font-size:2.3rem;font-weight:700}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.grid button{min-height:76px;min-width:0}
+.stack{display:grid;gap:10px;margin-top:12px}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:ltr;margin-top:12px;min-height:56px}
+.slot{border-bottom:3px dashed var(--line);padding-bottom:8px}
+.ok{background:var(--go)!important;border-color:var(--go)!important;color:#fff!important}
+.bad{background:var(--no)!important;border-color:var(--no)!important;color:#fff!important;animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.bar{height:12px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--go)}
+.bub{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:8px 14px;margin:8px 0;max-width:85%;direction:ltr;text-align:left}
+.bub.b{margin-left:auto;border-color:var(--m)}
+.mute{color:var(--mute);font-size:.95rem}
+.story{font-size:1.3rem;line-height:2;text-align:left;direction:ltr}
+@media (prefers-reduced-motion:reduce){.bad{animation:none}}
+.path{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.stone{width:29%;max-width:112px;font-size:3rem;border:4px solid #fff;border-bottom-width:8px;box-shadow:0 6px 14px #0003}
+.stone:nth-child(5n+1){background:linear-gradient(150deg,#ffb3c1,#ff5d8f)}
+.stone:nth-child(5n+2){background:linear-gradient(150deg,#ffe38a,#ffab2e)}
+.stone:nth-child(5n+3){background:linear-gradient(150deg,#b8f2a1,#3ec97a)}
+.stone:nth-child(5n+4){background:linear-gradient(150deg,#a9e4ff,#3b9df0)}
+.stone:nth-child(5n){background:linear-gradient(150deg,#e2c6ff,#9466e8)}
+.stone small{font-size:.9rem;color:#fff;text-shadow:0 1px 3px #000a}
+.stone.next{border-color:var(--sun);animation:hop 1.2s ease-in-out infinite}
+@keyframes hop{50%{transform:translateY(-8px) scale(1.06)}}
+[data-v]{border:4px solid #fff;border-bottom-width:8px;color:#17324d;font-weight:700}
+[data-v] span:first-child{font-size:3.2rem!important}
+[data-v]:nth-child(5n+1){background:#ffd0da}[data-v]:nth-child(5n+2){background:#ffe9a8}[data-v]:nth-child(5n+3){background:#d3f5c4}[data-v]:nth-child(5n+4){background:#c5ebff}[data-v]:nth-child(5n){background:#eadbff}
+@media (prefers-reduced-motion:reduce){.stone.next{animation:none}}
+</style>
+<div class="wrap" id="app" dir="rtl" lang="ar"></div>
+<script>
+// lesson: [titleEn, titleAr, "word=ar=emoji;...", "sentence=ar", [qA,qB,arA,arB], "extra=ar~..."]
+const M=[
+{n:"الشهر الأول",t:"الكلمات الأولى",c:"#1d6fa5",l:[
+["Hello and greetings","التحية","hello=مرحبًا=👋;good morning=صباح الخير=🌅;goodbye=إلى اللقاء=🚪;please=من فضلك=🙏","Hello! My name is Selim.=مرحبًا! اسمي سليم.",["Hello, Selim!","Hello!","مرحبًا يا سليم!","مرحبًا!"],"Good morning, Mom!=صباح الخير يا ماما!~Goodbye, my friend.=مع السلامة يا صديقي.~Water, please.=ماء من فضلك."],
+["My name and age","اسمي وعمري","name=اسم=📛;age=عمر=🎂;six=ستة=6️⃣;I am=أنا=🙋","My name is Selim. I am six.=اسمي سليم. عمري ست سنوات.",["What is your name?","My name is Selim.","ما اسمك؟","اسمي سليم."],"How old are you?=كم عمرك؟~I am six years old.=عمري ست سنوات.~Her name is Mona.=اسمها منى."],
+["Colors around me","الألوان","red=أحمر=🔴;blue=أزرق=🔵;green=أخضر=🟢;yellow=أصفر=🟡","It is blue.=إنه أزرق.",["What color is it?","It is red.","ما لونه؟","إنه أحمر."],"The sky is blue.=السماء زرقاء.~The apple is red.=التفاحة حمراء.~The sun is yellow.=الشمس صفراء."],
+["Numbers 1 to 5","الأرقام ١-٥","one=واحد=1️⃣;two=اثنان=2️⃣;three=ثلاثة=3️⃣;four=أربعة=4️⃣;five=خمسة=5️⃣","I have three pencils.=لدي ثلاثة أقلام رصاص.",["How many?","Three!","كم عددها؟","ثلاثة!"],"I see two cats.=أرى قطتين.~I have one nose.=لدي أنف واحد.~Five little fish.=خمس سمكات صغيرة."],
+["Numbers 6 to 10","الأرقام ٦-١٠","six=ستة=6️⃣;seven=سبعة=7️⃣;eight=ثمانية=8️⃣;nine=تسعة=9️⃣;ten=عشرة=🔟","I can count to ten.=أستطيع العد حتى عشرة.",["Can you count?","Yes, I can!","هل تستطيع العد؟","نعم، أستطيع!"],"I have ten fingers.=لدي عشرة أصابع.~A spider has eight legs.=العنكبوت له ثماني أرجل.~I see six stars.=أرى ست نجوم."],
+["Shapes","الأشكال","circle=دائرة=⭕;square=مربع=🟥;triangle=مثلث=🔺;star=نجمة=⭐","A ball is a circle.=الكرة شكلها دائرة.",["What shape is it?","A circle.","ما هذا الشكل؟","دائرة."],"The window is a square.=النافذة مربعة.~I draw a yellow star.=أرسم نجمة صفراء.~It is a red triangle.=إنه مثلث أحمر."],
+["Things at school","أدوات المدرسة","book=كتاب=📘;pencil=قلم رصاص=✏️;bag=حقيبة=🎒;chair=كرسي=🪑","This is my book.=هذا كتابي.",["What is this?","It is a pencil.","ما هذا؟","هذا قلم رصاص."],"My bag is blue.=حقيبتي زرقاء.~I sit on a chair.=أجلس على كرسي.~The book is on the desk.=الكتاب على المكتب."],
+["My family","عائلتي","mother=أم=👩;father=أب=👨;brother=أخ=👦;sister=أخت=👧","This is my family.=هذه عائلتي.",["Who is this?","This is my mother.","من هذه؟","هذه أمي."],"I love my father.=أحب أبي.~My brother is funny.=أخي مرح.~My sister can sing.=أختي تستطيع الغناء."],
+["Parts of my body","أجزاء جسمي","head=رأس=🙂;eyes=عيون=👀;nose=أنف=👃;hands=يدان=👐","I have two eyes.=لدي عينان.",["Touch your nose.","Here!","المس أنفك.","ها هو!"],"Wash your hands.=اغسل يديك.~Close your eyes.=أغمض عينيك.~This is my head.=هذا رأسي."],
+["Animals","الحيوانات","cat=قطة=🐱;dog=كلب=🐶;bird=طائر=🐦;fish=سمكة=🐟","I see a cat.=أرى قطة.",["What animal is it?","It is a dog.","ما هذا الحيوان؟","إنه كلب."],"The bird can fly.=الطائر يستطيع الطيران.~A fish can swim.=السمكة تستطيع السباحة.~The dog is big.=الكلب كبير."],
+["Fruits","الفاكهة","apple=تفاحة=🍎;banana=موزة=🍌;orange=برتقالة=🍊;grapes=عنب=🍇","I like apples.=أنا أحب التفاح.",["Do you like bananas?","Yes, I do.","هل تحب الموز؟","نعم."],"The banana is yellow.=الموزة صفراء.~I eat an orange.=آكل برتقالة.~I like green grapes.=أحب العنب الأخضر."],
+["Vegetables","الخضروات","carrot=جزرة=🥕;cucumber=خيار=🥒;tomato=طماطم=🍅;potato=بطاطس=🥔","I eat cucumber.=أنا آكل الخيار.",["What do you eat?","I eat a carrot.","ماذا تأكل؟","آكل جزرة."],"The tomato is red.=الطماطم حمراء.~The rabbit likes carrots.=الأرنب يحب الجزر.~I like potato.=أحب البطاطس."],
+["Drinks and snacks","المشروبات","water=ماء=💧;milk=لبن=🥛;juice=عصير=🧃;sandwich=شطيرة=🥪","I drink water.=أنا أشرب الماء.",["Would you like milk?","Yes, please.","هل تريد لبنًا؟","نعم، من فضلك."],"I drink milk in the morning.=أشرب اللبن في الصباح.~This juice is sweet.=هذا العصير حلو.~I eat a sandwich.=آكل شطيرة."],
+["My toys","ألعابي","ball=كرة=⚽;car=سيارة=🚗;doll=دمية=🪆;kite=طائرة ورقية=🪁","This is my ball.=هذه كرتي.",["What is your favorite toy?","My favorite toy is a car.","ما لعبتك المفضلة؟","لعبتي المفضلة سيارة."],"My kite is green.=طائرتي الورقية خضراء.~I play with a ball.=ألعب بالكرة.~The car is fast.=السيارة سريعة."],
+["Feelings","المشاعر","happy=سعيد=😄;sad=حزين=😢;tired=متعب=🥱;angry=غاضب=😠","I feel happy.=أشعر بالسعادة.",["How are you?","I am happy.","كيف حالك؟","أنا سعيد."],"I am tired at night.=أنا متعب في الليل.~The baby is sad.=الطفل الرضيع حزين.~Are you happy?=هل أنت سعيد؟"],
+["Actions","الأفعال","run=يجري=🏃;jump=يقفز=🤸;walk=يمشي=🚶;clap=يصفق=👏","I can jump.=أستطيع القفز.",["Can you clap?","Yes, I can.","هل تستطيع التصفيق؟","نعم، أستطيع."],"I can run fast.=أستطيع الجري بسرعة.~We walk to school.=نمشي إلى المدرسة.~Clap your hands.=صفق بيديك."],
+["The weather","الطقس","sunny=مشمس=☀️;rainy=ممطر=🌧️;hot=حار=🥵;cold=بارد=🥶","It is sunny today.=الجو مشمس اليوم.",["How is the weather?","It is sunny.","كيف الطقس؟","الجو مشمس."],"It is rainy. Take an umbrella.=الجو ممطر. خذ مظلة.~The water is cold.=الماء بارد.~Summer is hot.=الصيف حار."],
+["Clothes","الملابس","shirt=قميص=👕;shoes=حذاء=👟;hat=قبعة=🧢;dress=فستان=👗","I wear blue shoes.=أرتدي حذاءً أزرق.",["What are you wearing?","I am wearing a shirt.","ماذا ترتدي؟","أرتدي قميصًا."],"My shirt is white.=قميصي أبيض.~Put on your hat.=ارتد قبعتك.~She has a pink dress.=لديها فستان وردي."],
+["My home","منزلي","room=غرفة=🛋️;door=باب=🚪;window=نافذة=🪟;bed=سرير=🛏️","This is my room.=هذه غرفتي.",["Where is your bed?","In my room.","أين سريرك؟","في غرفتي."],"Open the door, please.=افتح الباب من فضلك.~Close the window.=أغلق النافذة.~My bed is small.=سريري صغير."],
+["My first presentation","عرضي الأول","I=أنا=🙋;like=أحب=❤️;have=لدي=🤲;favorite=مفضل=🏆","My name is Selim. I am six. I like blue.=اسمي سليم. عمري ست سنوات. أحب الأزرق.",["Tell me about you.","My name is Selim. I like cats.","أخبرني عن نفسك.","اسمي سليم. أحب القطط."],"I have a new book.=لدي كتاب جديد.~My favorite color is blue.=لوني المفضل الأزرق.~I like my family.=أحب عائلتي."]]},
+{n:"الشهر الثاني",t:"تكوين الجمل",c:"#12806f",l:[
+["I am","أنا أكون","I am=أنا=🙋;happy=سعيد=😄;six=ستة=6️⃣;a boy=ولد=👦","I am six. I am happy.=عمري ست سنوات. أنا سعيد.",["How are you?","I am happy.","كيف حالك؟","أنا سعيد."],"I am a good boy.=أنا ولد مهذب.~I am at home.=أنا في المنزل.~I am not tired.=أنا لست متعبًا."],
+["I have","لدي","I have=لدي=🤲;a book=كتاب=📘;a ball=كرة=⚽;two eyes=عينان=👀","I have a blue bag.=لدي حقيبة زرقاء.",["What do you have?","I have a ball.","ماذا لديك؟","لدي كرة."],"I have a small cat.=لدي قطة صغيرة.~I have two hands.=لدي يدان.~I have a red car.=لدي سيارة حمراء."],
+["I like / I do not like","أحب / لا أحب","I like=أنا أحب=👍;I do not like=أنا لا أحب=👎;rice=أرز=🍚;carrots=جزر=🥕","I like apples. I do not like onions.=أحب التفاح. لا أحب البصل.",["Do you like milk?","Yes, I do.","هل تحب اللبن؟","نعم."],"I like rice and chicken.=أحب الأرز والدجاج.~I do not like cold milk.=لا أحب اللبن البارد.~Do you like carrots?=هل تحب الجزر؟"],
+["He is / She is","هو / هي","he=هو=👦;she=هي=👧;he is=هو يكون=🙋‍♂️;she is=هي تكون=🙋‍♀️","He is tall. She is happy.=هو طويل. هي سعيدة.",["Who is she?","She is my sister.","من هي؟","إنها أختي."],"He is my father.=هو أبي.~She is my mother.=هي أمي.~He is not sad.=هو ليس حزينًا."],
+["He has / She has","لديه / لديها","he has=لديه=👦;she has=لديها=👧;hair=شعر=💇;a bag=حقيبة=🎒","She has a red bag.=لديها حقيبة حمراء.",["What does he have?","He has a book.","ماذا لديه؟","لديه كتاب."],"He has black hair.=شعره أسود.~She has a small doll.=لديها دمية صغيرة.~He has two brothers.=لديه أخوان."],
+["Can and cannot","أستطيع ولا أستطيع","can=يستطيع=✅;cannot=لا يستطيع=❌;swim=يسبح=🏊;ride=يركب=🚴","I can ride a bike.=أستطيع ركوب الدراجة.",["Can you swim?","No, I cannot.","هل تستطيع السباحة؟","لا، لا أستطيع."],"I can swim in the pool.=أستطيع السباحة في المسبح.~A fish cannot walk.=السمكة لا تستطيع المشي.~Can you ride a horse?=هل تستطيع ركوب الحصان؟"],
+["This and that","هذا وذلك","this=هذا=👇;that=ذلك=👉;this is=هذا هو=📍;that is=ذلك هو=🔭","This is my pencil. That is your bag.=هذا قلمي. تلك حقيبتك.",["What is this?","This is a ruler.","ما هذا؟","هذه مسطرة."],"That is a big tree.=تلك شجرة كبيرة.~This is my room.=هذه غرفتي.~Is that your ball?=هل تلك كرتك؟"],
+["In, on and under","في وعلى وتحت","in=داخل=📥;on=على=🔝;under=تحت=⬇️;box=صندوق=📦","The ball is under the chair.=الكرة تحت الكرسي.",["Where is the toy?","It is in the box.","أين اللعبة؟","إنها داخل الصندوق."],"The cat is in the box.=القطة داخل الصندوق.~The book is on the table.=الكتاب على الطاولة.~The shoes are under the bed.=الحذاء تحت السرير."],
+["Where is it?","أين هو؟","where=أين=❓;near=بالقرب من=📌;next to=بجوار=↔️;behind=خلف=🙈","The bag is next to the desk.=الحقيبة بجوار المكتب.",["Where is the book?","It is on the table.","أين الكتاب؟","على الطاولة."],"The dog is behind the door.=الكلب خلف الباب.~My school is near my home.=مدرستي قريبة من منزلي.~Sit next to me.=اجلس بجواري."],
+["What is it?","ما هذا؟","what=ماذا=❔;ruler=مسطرة=📏;eraser=ممحاة=🧽;marker=قلم تخطيط=🖍️","What is it? It is an eraser.=ما هذا؟ إنها ممحاة.",["What is this?","It is a ruler.","ما هذا؟","إنها مسطرة."],"The ruler is in my bag.=المسطرة في حقيبتي.~I need an eraser.=أحتاج ممحاة.~My marker is green.=قلم التخطيط الخاص بي أخضر."],
+["Who is it?","من هذا؟","who=من=🕵️;teacher=معلم=🧑‍🏫;friend=صديق=🤝;doctor=طبيب=🧑‍⚕️","He is my friend.=هو صديقي.",["Who is she?","She is my teacher.","من هي؟","إنها معلمتي."],"The doctor helps people.=الطبيب يساعد الناس.~My teacher is kind.=معلمتي طيبة.~Who is your friend?=من صديقك؟"],
+["My daily routine","روتيني اليومي","wake up=أستيقظ=⏰;wash=أغسل=🧼;eat=آكل=🍽️;sleep=أنام=😴","I wake up. I eat breakfast.=أستيقظ. أتناول الإفطار.",["What do you do in the morning?","I eat breakfast.","ماذا تفعل صباحًا؟","أتناول الإفطار."],"I wash my face.=أغسل وجهي.~I eat lunch at school.=أتناول الغداء في المدرسة.~I sleep at night.=أنام ليلًا."],
+["At school","في المدرسة","classroom=فصل=🏫;teacher=معلم=🧑‍🏫;learn=يتعلم=🧠;read=يقرأ=📖","I read at school.=أقرأ في المدرسة.",["Where do you learn?","At school.","أين تتعلم؟","في المدرسة."],"We learn English.=نتعلم الإنجليزية.~Our classroom is big.=فصلنا كبير.~I can read a story.=أستطيع قراءة قصة."],
+["At home","في المنزل","kitchen=مطبخ=🍳;bathroom=حمام=🛁;living room=غرفة المعيشة=🛋️;garden=حديقة المنزل=🌻","I play in the living room.=ألعب في غرفة المعيشة.",["Where do you eat?","In the kitchen.","أين تأكل؟","في المطبخ."],"Mom is in the kitchen.=ماما في المطبخ.~There are flowers in the garden.=توجد زهور في الحديقة.~The soap is in the bathroom.=الصابون في الحمام."],
+["Places in my area","أماكن حولي","park=حديقة عامة=🌳;shop=متجر=🏪;school=مدرسة=🏫;hospital=مستشفى=🏥","I go to the park.=أذهب إلى الحديقة.",["Where do you play?","In the park.","أين تلعب؟","في الحديقة."],"I buy milk from the shop.=أشتري اللبن من المتجر.~The doctor works in a hospital.=الطبيب يعمل في مستشفى.~My school is beautiful.=مدرستي جميلة."],
+["Describing things","وصف الأشياء","big=كبير=🐘;small=صغير=🐜;long=طويل=🐍;short=قصير=🤏","The ruler is long.=المسطرة طويلة.",["Is the ball big?","Yes, it is.","هل الكرة كبيرة؟","نعم."],"An elephant is big.=الفيل كبير.~The ant is very small.=النملة صغيرة جدًا.~My pencil is short.=قلمي قصير."],
+["Colors and objects","الألوان مع الأشياء","a red car=سيارة حمراء=🚗;a green tree=شجرة خضراء=🌳;a blue cup=كوب أزرق=🥤;a yellow sun=شمس صفراء=☀️","I see a small green tree.=أرى شجرة خضراء صغيرة.",["What can you see?","I can see a red car.","ماذا ترى؟","أرى سيارة حمراء."],"I have a big red ball.=لدي كرة حمراء كبيرة.~It is a small blue fish.=إنها سمكة زرقاء صغيرة.~She has a long yellow ruler.=لديها مسطرة صفراء طويلة."],
+["Ask and answer","اسأل وأجب","what=ماذا=❔;where=أين=🗺️;who=من=🕵️;how many=كم عدد=🔢","How many books do you have?=كم كتابًا لديك؟",["How many pencils?","I have two pencils.","كم قلمًا؟","لدي قلمان."],"What do you like?=ماذا تحب؟~Where is my hat?=أين قبعتي؟~Who is in the room?=من في الغرفة؟"],
+["Picture talk","التحدث عن صورة","I can see=أستطيع أن أرى=👀;there is=يوجد=☝️;there are=يوجد (جمع)=✌️;a boy=ولد=👦","I can see a boy and two balls.=أستطيع أن أرى ولدًا وكرتين.",["What can you see?","I can see a dog.","ماذا ترى؟","أرى كلبًا."],"There is a cat on the bed.=توجد قطة على السرير.~There are three birds.=يوجد ثلاثة طيور.~I can see a big house.=أستطيع أن أرى منزلًا كبيرًا."],
+["My sentence project","مشروع الجمل","I am=أنا=🙋;I have=لدي=🤲;I like=أحب=❤️;I can=أستطيع=💪","I am Selim. I have a book. I like reading. I can read.=أنا سليم. لدي كتاب. أحب القراءة. أستطيع القراءة.",["Tell me two things about you.","I am six. I can swim.","أخبرني شيئين عن نفسك.","عمري ست سنوات. أستطيع السباحة."],"I am a clever boy.=أنا ولد ذكي.~I like drawing animals.=أحب رسم الحيوانات.~I can help my mother.=أستطيع مساعدة أمي."]]},
+{n:"الشهر الثالث",t:"المحادثة والثقة",c:"#a4532e",l:[
+["My morning","صباحي","first=أولًا=🥇;then=ثم=➡️;brush my teeth=أنظف أسناني=🪥;get dressed=أرتدي ملابسي=👕","First, I wake up. Then, I brush my teeth.=أولًا أستيقظ. ثم أنظف أسناني.",["What do you do first?","I brush my teeth.","ماذا تفعل أولًا؟","أنظف أسناني."],"Then, I get dressed.=ثم أرتدي ملابسي.~I brush my teeth at night.=أنظف أسناني ليلًا.~First, I wash my face.=أولًا أغسل وجهي."],
+["My day in order","يومي بالترتيب","in the morning=في الصباح=🌅;in the afternoon=بعد الظهر=🌤️;in the evening=في المساء=🌆;at night=ليلًا=🌙","I go to school in the morning.=أذهب إلى المدرسة في الصباح.",["When do you sleep?","At night.","متى تنام؟","ليلًا."],"I play in the afternoon.=ألعب بعد الظهر.~I read in the evening.=أقرأ في المساء.~The stars shine at night.=النجوم تلمع ليلًا."],
+["First, next, finally","الترتيب","first=أولًا=🥇;next=بعد ذلك=🥈;finally=أخيرًا=🏁;make=يصنع=🛠️","First, I get my bag. Next, I go to school. Finally, I come home.=أولًا أجهز حقيبتي. بعد ذلك أذهب للمدرسة. أخيرًا أعود للمنزل.",["What happens next?","Next, I eat lunch.","ماذا يحدث بعد ذلك؟","بعد ذلك أتغدى."],"I make a sandwich.=أصنع شطيرة.~Finally, I go to bed.=أخيرًا أذهب للنوم.~Next, we read a story.=بعد ذلك نقرأ قصة."],
+["Describe a person","صف شخصًا","kind=طيب=💖;funny=مرح=🤣;tall=طويل=🦒;young=صغير السن=🧒","My friend is funny and kind.=صديقي مرح وطيب.",["Tell me about your friend.","He is kind.","أخبرني عن صديقك.","إنه طيب."],"My father is tall.=أبي طويل.~My sister is young.=أختي صغيرة السن.~The clown is funny.=المهرج مضحك."],
+["Talk about my family","أتحدث عن عائلتي","parents=الوالدان=👫;grandmother=جدة=👵;grandfather=جد=👴;together=معًا=🤗","I love my family. We play together.=أحب عائلتي. نلعب معًا.",["Who do you play with?","I play with my brother.","مع من تلعب؟","ألعب مع أخي."],"My parents love me.=والداي يحبانني.~Grandmother makes a cake.=جدتي تصنع كعكة.~We eat together.=نأكل معًا."],
+["Food I enjoy","طعامي المحبوب","delicious=لذيذ=😋;sweet=حلو=🍬;salty=مالح=🧂;favorite meal=وجبتي المفضلة=🍗","My favorite meal is chicken and rice.=وجبتي المفضلة هي الدجاج والأرز.",["What food do you like?","I like fruit because it is sweet.","ما الطعام الذي تحبه؟","أحب الفاكهة لأنها حلوة."],"This cake is delicious.=هذه الكعكة لذيذة.~The chips are salty.=رقائق البطاطس مالحة.~Honey is very sweet.=العسل حلو جدًا."],
+["My favorite game","لعبتي المفضلة","football=كرة القدم=⚽;swimming=السباحة=🏊;drawing=الرسم=🎨;because=لأن=💡","I like drawing because it is fun.=أحب الرسم لأنه ممتع.",["Why do you like football?","Because it is fun.","لماذا تحب كرة القدم؟","لأنها ممتعة."],"I play football with my friends.=ألعب كرة القدم مع أصدقائي.~Swimming is my favorite game.=السباحة رياضتي المفضلة.~I am happy because it is sunny.=أنا سعيد لأن الجو مشمس."],
+["In the classroom","في الفصل","listen=يستمع=👂;answer=يجيب=💬;ask=يسأل=🙋;share=يشارك=🤲","I listen to my teacher.=أستمع إلى معلمي.",["What do you do in class?","I listen and answer.","ماذا تفعل في الفصل؟","أستمع وأجيب."],"Can I ask a question?=هل يمكنني أن أسأل سؤالًا؟~I share my pencils.=أشارك أقلامي.~I can answer the question.=أستطيع إجابة السؤال."],
+["Help at home","أساعد في المنزل","tidy up=يرتب=🧹;put away=يعيد إلى مكانه=🗄️;help=يساعد=🦸;please=من فضلك=🙏","I help my family. I tidy up my toys.=أساعد عائلتي. أرتب ألعابي.",["Can you help me, please?","Yes, of course.","هل يمكنك مساعدتي؟","نعم بالتأكيد."],"I tidy up my room.=أرتب غرفتي.~Put away your shoes.=ضع حذاءك في مكانه.~Can I help you?=هل أساعدك؟"],
+["Where things belong","أين نضع الأشياء","shelf=رف=📚;drawer=درج=🗄️;basket=سلة=🧺;put=يضع=📥","I put my books on the shelf.=أضع كتبي على الرف.",["Where do toys go?","In the basket.","أين نضع الألعاب؟","في السلة."],"The socks are in the drawer.=الجوارب في الدرج.~Put the apples in the basket.=ضع التفاح في السلة.~The shelf is high.=الرف عالٍ."],
+["Talk about the weather","أتحدث عن الطقس","cloudy=غائم=☁️;windy=عاصف=🌬️;today=اليوم=📅;wear=يرتدي=🧥","It is windy today, so I wear a jacket.=الجو عاصف اليوم، لذلك أرتدي سترة.",["What is the weather like?","It is cloudy.","كيف حالة الطقس؟","الجو غائم."],"It is cloudy today.=الجو غائم اليوم.~I wear a hat in the sun.=أرتدي قبعة في الشمس.~The kite flies on a windy day.=الطائرة الورقية تطير في يوم عاصف."],
+["About yesterday","ماذا فعلت أمس","yesterday=أمس=⏪;played=لعبت=🎲;visited=زرت=🏡;watched=شاهدت=📺","Yesterday, I played with my friend.=أمس لعبت مع صديقي.",["What did you do yesterday?","I played and watched TV.","ماذا فعلت أمس؟","لعبت وشاهدت التلفاز."],"I visited my grandmother.=زرت جدتي.~We watched a film.=شاهدنا فيلمًا.~Yesterday was sunny.=أمس كان مشمسًا."],
+["My weekend","عطلة الأسبوع","weekend=عطلة نهاية الأسبوع=🎉;went=ذهبت=🚶;park=حديقة=🌳;family=عائلة=👨‍👩‍👦","On the weekend, I went to the park.=في العطلة ذهبت إلى الحديقة.",["Where did you go?","I went to the park.","إلى أين ذهبت؟","ذهبت إلى الحديقة."],"I went with my family.=ذهبت مع عائلتي.~My weekend was fun.=كانت عطلتي ممتعة.~We played in the park.=لعبنا في الحديقة."],
+["Follow-up questions","أسئلة إضافية","why=لماذا=🤔;when=متى=🕒;who with=مع من=👥;what else=ماذا أيضًا=➕","I like football. What about you?=أحب كرة القدم. ماذا عنك؟",["I went to the park.","Who did you go with?","ذهبت إلى الحديقة.","مع من ذهبت؟"],"Why are you happy?=لماذا أنت سعيد؟~When do you play?=متى تلعب؟~What else do you like?=ماذا تحب أيضًا؟"],
+["Simple directions","الاتجاهات","go straight=اذهب مستقيمًا=⬆️;turn left=انعطف يسارًا=⬅️;turn right=انعطف يمينًا=➡️;stop=توقف=🛑","Go straight and turn left.=اذهب مستقيمًا ثم انعطف يسارًا.",["How can I get to the door?","Go straight.","كيف أصل إلى الباب؟","اذهب مستقيمًا."],"Turn right at the door.=انعطف يمينًا عند الباب.~Stop next to the bed.=توقف بجوار السرير.~Go straight to the kitchen.=اذهب مباشرة إلى المطبخ."],
+["At the shop","في المتجر","How much?=بكم؟=💰;I want=أريد=👉;here you are=تفضل=🎁;thank you=شكرًا=😊","I want an apple, please.=أريد تفاحة من فضلك.",["Can I help you?","I want two apples, please.","هل أستطيع مساعدتك؟","أريد تفاحتين من فضلك."],"How much is this ball?=بكم هذه الكرة؟~Here you are. Thank you!=تفضل. شكرًا!~I want some milk.=أريد بعض اللبن."],
+["At a restaurant","في المطعم","menu=قائمة الطعام=📋;I would like=أود=🙂;please=من فضلك=🙏;the bill=الحساب=🧾","I would like juice, please.=أود عصيرًا من فضلك.",["What would you like?","I would like a sandwich.","ماذا تريد؟","أود شطيرة."],"Can I see the menu?=هل يمكنني رؤية القائمة؟~The bill, please.=الحساب من فضلك.~I would like some water.=أود بعض الماء."],
+["Tell a short story","احك قصة","one day=في يوم من الأيام=📆;then=ثم=➡️;because=لأن=💡;the end=النهاية=🔚","One day, I found a small cat. I helped it. The end.=في يوم وجدت قطة صغيرة. ساعدتها. النهاية.",["What happened next?","The cat went home.","ماذا حدث بعد ذلك؟","عادت القطة إلى المنزل."],"One day, I saw a bird.=في يوم رأيت طائرًا.~Then, it flew away.=ثم طار بعيدًا.~It was sad because it was lost.=كانت حزينة لأنها تائهة."],
+["My show-and-tell","عرضي للآخرين","today=اليوم=📅;I chose=اخترت=👆;it is special=إنه مميز=✨;thank you for listening=شكرًا لاستماعكم=👏","Today I want to show you my favorite toy.=اليوم أريد أن أريكم لعبتي المفضلة.",["Why did you choose it?","Because I love it.","لماذا اخترتها؟","لأنني أحبها."],"I chose my red car.=اخترت سيارتي الحمراء.~It is special to me.=إنها مميزة بالنسبة لي.~Thank you for listening.=شكرًا لاستماعكم."],
+["English celebration","احتفالي","I learned=تعلمت=🎓;I can speak=أستطيع التحدث=🗣️;thank you=شكرًا=😊;well done=أحسنت=🌟","I learned many words. I can speak English!=تعلمت كلمات كثيرة. أستطيع التحدث بالإنجليزية!",["What can you do now?","I can talk about my day.","ماذا تستطيع أن تفعل الآن؟","أستطيع التحدث عن يومي."],"Well done, Selim!=أحسنت يا سليم!~I can ask and answer.=أستطيع أن أسأل وأجيب.~I learned about animals.=تعلمت عن الحيوانات."]]}];
+
+// one story per week: [title, text, [[question, correct, wrong, wrong]...]]
+const S=[
+["Selim says hello","Hello! My name is Selim. I am six. I have one blue bag and two red pencils.",[["How old is Selim?","six","five","ten"],["What color is the bag?","blue","red","green"],["How many pencils?","two","one","three"]]],
+["The family cat","This is my family. My mother has a book. My sister has a cat. The cat has two green eyes.",[["Who has a book?","mother","sister","father"],["What does the sister have?","a cat","a dog","a fish"],["What color are the eyes?","green","blue","yellow"]]],
+["A picnic","Today I am happy. I eat a sandwich and a banana. My brother drinks orange juice. We play with a ball.",[["How does Selim feel?","happy","sad","angry"],["What does Selim eat?","a sandwich and a banana","a carrot","rice"],["What do they play with?","a ball","a kite","a car"]]],
+["A sunny day","It is sunny today. I wear a hat and blue shoes. I run and jump. Then I go to my room.",[["How is the weather?","sunny","rainy","cold"],["What color are the shoes?","blue","red","white"],["Where does Selim go?","to his room","to school","to the shop"]]],
+["My friend Adam","Adam is my friend. He has a red bag. He likes apples. He does not like onions.",[["Who is Adam?","my friend","my teacher","my father"],["What does Adam like?","apples","onions","milk"],["What color is his bag?","red","blue","black"]]],
+["Where is the ball?","I cannot see my ball. It is not on the bed. It is not in the box. It is under the chair!",[["What is Selim looking for?","a ball","a book","a hat"],["Is the ball on the bed?","no","yes","we do not know"],["Where is the ball?","under the chair","in the box","on the bed"]]],
+["My school day","I wake up and eat breakfast. I go to school. My teacher is kind. I read a book in the classroom.",[["What does Selim do after he wakes up?","eats breakfast","sleeps","swims"],["How is the teacher?","kind","angry","sad"],["Where does Selim read?","in the classroom","in the garden","in the kitchen"]]],
+["The picture","I can see a big tree. There is a small boy under the tree. There are three yellow birds.",[["How big is the tree?","big","small","short"],["Where is the boy?","under the tree","in the car","on the bed"],["How many birds?","three","two","five"]]],
+["Grandmother's house","First, I get dressed. Next, we visit my grandmother. She is very kind. Finally, we eat together.",[["What happens first?","Selim gets dressed","they eat","he sleeps"],["Who do they visit?","grandmother","the doctor","the teacher"],["What do they do at the end?","eat together","swim","draw"]]],
+["Clean room","My room is not tidy. I put my books on the shelf. I put my toys in the basket. My mother says: Well done!",[["Where are the books now?","on the shelf","under the bed","in the basket"],["Where are the toys?","in the basket","on the shelf","in the car"],["What does mother say?","Well done","Goodbye","Stop"]]],
+["The weekend","Yesterday was windy. I went to the park with my father. We played with a kite because it was windy.",[["How was the weather?","windy","rainy","hot"],["Who went with Selim?","his father","his friend","his sister"],["Why did they play with a kite?","because it was windy","because it was night","because it was cold"]]],
+["The lost kitten","One day, I found a small cat. It was sad because it was hungry. I gave it some milk. Then it was happy.",[["What did Selim find?","a small cat","a big dog","a bird"],["Why was it sad?","because it was hungry","because it was tall","because it was night"],["What did Selim give it?","milk","juice","rice"]]]];
+const V=[
+["Farm animals","حيوانات المزرعة","cow=بقرة=🐄;horse=حصان=🐴;sheep=خروف=🐑;duck=بطة=🦆;hen=دجاجة=🐔;goat=ماعز=🐐;pig=خنزير=🐷;rabbit=أرنب=🐰;donkey=حمار=🫏;mouse=فأر=🐭"],
+["Wild animals","حيوانات الغابة","lion=أسد=🦁;elephant=فيل=🐘;monkey=قرد=🐒;giraffe=زرافة=🦒;zebra=حمار وحشي=🦓;tiger=نمر=🐯;bear=دب=🐻;snake=ثعبان=🐍;camel=جمل=🐫;fox=ثعلب=🦊"],
+["Sea animals","حيوانات البحر","whale=حوت=🐳;shark=سمكة قرش=🦈;dolphin=دولفين=🐬;octopus=أخطبوط=🐙;crab=كابوريا=🦀;turtle=سلحفاة=🐢;shell=صدفة=🐚;seal=فقمة=🦭"],
+["Little creatures","كائنات صغيرة","ant=نملة=🐜;bee=نحلة=🐝;butterfly=فراشة=🦋;spider=عنكبوت=🕷️;frog=ضفدع=🐸;snail=قوقع=🐌;ladybird=دعسوقة=🐞;worm=دودة=🪱"],
+["More food","أكل تاني","bread=خبز=🍞;egg=بيضة=🥚;cheese=جبنة=🧀;chicken=فراخ=🍗;cake=كعكة=🍰;honey=عسل=🍯;soup=شوربة=🍲;pizza=بيتزا=🍕;ice cream=آيس كريم=🍦;biscuit=بسكويت=🍪"],
+["More fruit and vegetables","فاكهة وخضار","mango=مانجو=🥭;watermelon=بطيخ=🍉;strawberry=فراولة=🍓;lemon=ليمون=🍋;pear=كمثرى=🍐;pineapple=أناناس=🍍;onion=بصلة=🧅;corn=ذرة=🌽;pepper=فلفل=🫑"],
+["My face and body","وجهي وجسمي","ear=أذن=👂;mouth=فم=👄;tooth=سنة=🦷;tongue=لسان=👅;leg=رِجل=🦵;foot=قدم=🦶;arm=ذراع=💪;finger=صباع=☝️;heart=قلب=❤️;brain=مخ=🧠"],
+["Getting dressed","ملابسي","socks=شراب=🧦;jacket=جاكيت=🧥;trousers=بنطلون=👖;gloves=جوانتي=🧤;scarf=كوفية=🧣;glasses=نظارة=👓;boots=بوت=🥾;crown=تاج=👑"],
+["In the house","حاجات البيت","table=ترابيزة=🍽️;lamp=أباجورة=💡;clock=ساعة=🕰️;key=مفتاح=🔑;phone=تليفون=📱;television=تليفزيون=📺;spoon=ملعقة=🥄;cup=كوباية=🥤;soap=صابونة=🧼;toothbrush=فرشة أسنان=🪥"],
+["Going places","المواصلات","bus=أتوبيس=🚌;train=قطار=🚆;plane=طيارة=✈️;boat=مركب=⛵;bike=عجلة=🚲;taxi=تاكسي=🚕;truck=عربية نقل=🚚;rocket=صاروخ=🚀;ambulance=إسعاف=🚑;helicopter=هليكوبتر=🚁"],
+["Outside","الطبيعة","sun=شمس=☀️;moon=قمر=🌙;cloud=سحابة=☁️;rain=مطر=🌧️;tree=شجرة=🌳;flower=وردة=🌸;leaf=ورقة شجر=🍃;mountain=جبل=⛰️;sea=بحر=🌊;rainbow=قوس قزح=🌈"],
+["People who help us","ناس بتساعدنا","doctor=دكتور=🧑‍⚕️;police officer=ضابط شرطة=👮;firefighter=رجل المطافي=🧑‍🚒;farmer=فلاح=🧑‍🌾;chef=طباخ=🧑‍🍳;pilot=طيار=🧑‍✈️;baby=بيبي=👶;king=ملك=🤴;queen=ملكة=👸"],
+["More actions","أفعال جديدة","swim=يعوم=🏊;dance=يرقص=💃;sing=يغني=🎤;sleep=ينام=😴;eat=ياكل=🍽️;read=يقرأ=📖;write=يكتب=✍️;climb=يتسلق=🧗;cry=يعيط=😢;laugh=يضحك=😂"],
+["Colours and feelings","ألوان ومشاعر","pink=بمبي=🌸;purple=بنفسجي=🟣;brown=بني=🟤;black=أسود=⚫;white=أبيض=⚪;scared=خايف=😨;surprised=متفاجئ=😲;hungry=جعان=😋;thirsty=عطشان=🥵;sick=تعبان=🤒"]];
+const $=document.getElementById('app'),KEY='selim-v1';
+let P={s:{},w:{}};try{P=Object.assign(P,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
+const L=[];M.forEach((m,mi)=>m.l.forEach((a,i)=>{const pair=x=>{const p=x.split('=');return{en:p[0],ar:p[1]}};
+L.push({id:L.length,m:mi,d:i,en:a[0],ar:a[1],w:a[2].split(';').map(x=>{const p=x.split('=');return{en:p[0],ar:p[1],pic:p[2]}}),s:pair(a[3]),dl:a[4],x:a[5].split('~').map(pair)})}));
+const VT=V.map(v=>({en:v[0],ar:v[1],w:v[2].split(';').map(x=>{const p=x.split('=');return{en:p[0],ar:p[1],pic:p[2]}})}));
+const ALL=[...new Map([...L,...VT].flatMap(l=>l.w).map(w=>[w.en,w])).values()];
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+const en=t=>`<span class="en">${esc(t)}</span>`;
+function say(t,slow){if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=slow?.55:.85;const v=speechSynthesis.getVoices().find(v=>/^en[-_](US|GB)/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}
+function beep(ok){try{const c=beep.c||(beep.c=new AudioContext());(ok?[660,880]:[220]).forEach((f,i)=>{const o=c.createOscillator(),g=c.createGain();o.frequency.value=f;g.gain.value=.08;o.connect(g).connect(c.destination);o.start(c.currentTime+i*.12);o.stop(c.currentTime+i*.12+.12)})}catch(e){}}
+const el=(h)=>{$.innerHTML=h;window.scrollTo(0,0)};
+const on=(sel,fn)=>$.querySelectorAll(sel).forEach((b,i)=>b.onclick=()=>fn(b,i));
+const stars=()=>Object.values(P.s).reduce((a,b)=>a+b,0);
+const weakList=()=>Object.keys(P.w).filter(k=>P.w[k]>0).map(k=>ALL.find(w=>w.en===k)).filter(Boolean);
+
+let month=null;
+function home(){
+ const next=L.find(l=>!P.s[l.id]);if(month===null)month=next?next.m:0;
+ const m=M[month];$.style.setProperty('--m',m.c);
+ let h=`<div class="top"><h1>🚀 رحلة سليم</h1><span class="chip">⭐ ${stars()}</span></div>
+ <div class="mute">${next?`محطتك التالية: الدرس ${next.d+1} من ${M[next.m].n}`:'أنهيت الرحلة كلها. أنت بطل! 🏆'}</div>
+ <div class="tabs">${M.map((x,i)=>`<button data-m="${i}" aria-pressed="${i===month}">${x.n}<br><small>${x.t}</small></button>`).join('')}</div>`;
+ for(let w=0;w<4;w++){const ls=L.filter(l=>l.m===month&&(l.d/5|0)===w),k=month*4+w;
+  h+=`<h2>الأسبوع ${w+1}</h2><div class="path">${ls.map(l=>`<button class="stone${next===l?' next':''}" data-l="${l.id}" aria-label="درس ${l.d+1}: ${l.ar}" title="${l.ar}">${l.w[0].pic}<small>${'★'.repeat(P.s[l.id]||0)}</small></button>`).join('')}</div>
+  <div class="row"><button data-r="${k}">🎯 مراجعة الأسبوع ${P.s['r'+k]?'★'.repeat(P.s['r'+k]):''}</button><button data-s="${k}">📖 قصة ${P.s['s'+k]?'★'.repeat(P.s['s'+k]):''}</button></div>`}
+ const wk=weakList();
+ h+=`<h2>💎 كنز الكلمات (${VT.reduce((n,t)=>n+t.w.length,0)} كلمة)</h2><div class="grid">${VT.map((t,i)=>`<button data-v="${i}"><span style="font-size:2rem">${t.w[0].pic}</span><br>${t.ar}<br><small class="en">${t.en}</small> <span style="color:var(--sun)">${'★'.repeat(P.s['v'+i]||0)}</span></button>`).join('')}</div>`;
+ h+=`<h2>تحديات</h2><div class="stack"><button data-t>🏅 اختبار ${m.n} ${P.s['t'+month]?'★'.repeat(P.s['t'+month]):''}</button><button data-w ${wk.length?'':'disabled'}>💪 كلمات تحتاج تدريب (${wk.length})</button><button data-p>👨‍👦 ركن الوالدين</button></div>`;
+ el(h);
+ on('[data-m]',b=>{month=+b.dataset.m;home()});
+ on('[data-l]',b=>lesson(L[+b.dataset.l]));
+ on('[data-v]',b=>topic(+b.dataset.v));
+ on('[data-r]',b=>{const k=+b.dataset.r,ls=L.slice(k*5,k*5+5);run(quizSteps(ls,10),'r'+k)});
+ on('[data-s]',b=>story(+b.dataset.s));
+ on('[data-t]',()=>run(quizSteps(L.filter(l=>l.m===month),15),'t'+month));
+ on('[data-w]',()=>{const ws=shuf(weakList()).slice(0,8);run(ws.map(w=>shuf([listen,pick])[0](w,ALL)),'weak')});
+ on('[data-p]',parent);
+}
+
+/* a session is a list of steps; each step draws itself and calls next(mistakes) */
+function run(steps,key){
+ let i=0,miss=0;
+ const go=()=>{
+  if(i>=steps.length)return done(key,miss,steps);
+  el(`<div class="top"><button id="x">✖ خروج</button><span class="chip">${i+1} / ${steps.length}</span></div><div class="bar"><i style="width:${i/steps.length*100}%"></i></div><div id="st"></div>`);
+  document.getElementById('x').onclick=()=>{window.speechSynthesis&&speechSynthesis.cancel();home()};
+  steps[i](document.getElementById('st'),n=>{miss+=n||0;i++;go()});
+ };go();
+}
+function done(key,miss,steps){
+ const st=miss<=2?3:miss<=5?2:1;if(key!=='weak')P.s[key]=Math.max(P.s[key]||0,st);save();beep(true);
+ el(`<div class="card"><div class="big">🎉</div><h1>أحسنت يا سليم!</h1><div class="word en">Well done!</div><div style="font-size:2.5rem;color:var(--sun)">${'★'.repeat(st)}</div><div class="mute">عدد المحاولات الخاطئة: ${miss}</div><button class="pri" id="h">ارجع للخريطة</button></div>`);
+ document.getElementById('h').onclick=home;say('Well done, Selim!');
+}
+const nextBtn=(box,fn,t='التالي ◀')=>{const b=document.createElement('button');b.className='pri';b.textContent=t;b.onclick=fn;box.appendChild(b)};
+const q=(box,s,fn)=>box.querySelectorAll(s).forEach(b=>b.onclick=()=>fn(b));
+
+/* multiple choice used by several games */
+function choose(box,head,opts,speak,next,word){
+ let miss=0;
+ box.innerHTML=`<div class="card">${head}</div><div class="${opts.length>3?'grid':'stack'}">${opts.map((o,i)=>`<button data-i="${i}">${o.h}</button>`).join('')}</div>`;
+ if(speak){const b=box.querySelector('.card');const r=document.createElement('div');r.className='row';r.innerHTML='<button data-say>🔊 اسمع</button><button data-slow>🐢 ببطء</button>';b.appendChild(r);r.children[0].onclick=()=>say(speak);r.children[1].onclick=()=>say(speak,true);say(speak)}
+ q(box,'[data-i]',b=>{const o=opts[b.dataset.i];
+  if(o.ok){b.classList.add('ok');beep(true);box.querySelectorAll('[data-i]').forEach(x=>x.disabled=true);
+   if(word&&!miss&&P.w[word]>0){P.w[word]--;save()} if(o.say)say(o.say);setTimeout(()=>box.isConnected&&next(miss),900)}
+  else{b.classList.add('bad');b.disabled=true;beep(false);miss++;if(word){P.w[word]=(P.w[word]||0)+1;save()}}});
+}
+const others=(w,pool,n)=>{const out=[];for(const x of shuf(pool).concat(shuf(ALL))){if(x.en!==w.en&&x.ar!==w.ar&&x.pic!==w.pic&&!out.some(y=>y.en===x.en||y.ar===x.ar||y.pic===x.pic))out.push(x);if(out.length===n)break}return out};
+const listen=(w,pool)=>(box,next)=>choose(box,'<h2>اسمع واختر الصورة 👂</h2>',shuf([w,...others(w,pool,3)]).map(o=>({h:`<span style="font-size:2rem">${o.pic}</span><br>${o.ar}`,ok:o===w})),w.en,next,w.en);
+const pick=(w,pool)=>(box,next)=>choose(box,`<div class="big">${w.pic}</div><div class="word">${w.ar}</div><div class="mute">اختر الكلمة الإنجليزية</div>`,shuf([w,...others(w,pool,3)]).map(o=>({h:en(o.en),ok:o===w,say:o===w?w.en:''})),'',next,w.en);
+const meaning=(s,pool)=>(box,next)=>choose(box,'<h2>اسمع الجملة واختر معناها 🎧</h2>',shuf([s,...shuf(pool.filter(x=>x.ar!==s.ar)).slice(0,2)]).map(o=>({h:o.ar,ok:o===s})),s.en,next);
+
+const cards=l=>(box,next)=>{let k=0;const draw=()=>{const w=l.w[k];
+ box.innerHTML=`<div class="card"><div class="mute">كلمة جديدة ${k+1} من ${l.w.length}. قلها ٣ مرات!</div><div class="big">${w.pic}</div><div class="word en">${esc(w.en)}</div><div>${w.ar}</div><div class="row"><button id="a">🔊 اسمع</button><button id="b">🐢 ببطء</button></div></div>`;
+ box.querySelector('#a').onclick=()=>say(w.en);box.querySelector('#b').onclick=()=>say(w.en,true);say(w.en);
+ nextBtn(box,()=>{++k<l.w.length?draw():next(0)})};draw()};
+
+const match=l=>(box,next)=>{let sel=null,left=l.w.length,miss=0;
+ const a=shuf(l.w),b=shuf(l.w);
+ box.innerHTML=`<h2>وصّل الكلمة بصورتها 🔗</h2><div class="grid">${a.map((w,i)=>`<button data-a="${esc(w.en)}" style="grid-column:1;grid-row:${i+1}">${en(w.en)}</button>`).join('')}${b.map((w,i)=>`<button data-b="${esc(w.en)}" style="grid-column:2;grid-row:${i+1}">${w.pic} ${w.ar}</button>`).join('')}</div>`;
+ q(box,'[data-a]',x=>{box.querySelectorAll('[data-a]').forEach(y=>y.style.borderColor='');sel=x;x.style.borderColor='var(--sun)';say(x.dataset.a)});
+ q(box,'[data-b]',y=>{if(!sel)return;
+  if(sel.dataset.a===y.dataset.b){[sel,y].forEach(z=>{z.style.borderColor='';z.classList.add('ok');z.disabled=true});beep(true);sel=null;if(!--left)setTimeout(()=>box.isConnected&&next(miss),800)}
+  else{miss++;beep(false);y.classList.add('bad');setTimeout(()=>y.classList.remove('bad'),400)}})};
+
+/* tap tiles in order: used for spelling (letters) and sentences (words) */
+function order(box,head,parts,joiner,target,next){
+ let got=[],miss=0;const t=parts.map((p,i)=>({p,i}));let mix=shuf(t);for(let n=0;n<9&&mix.map(x=>x.p).join(joiner)===target;n++)mix=shuf(t);
+ box.innerHTML=`<div class="card">${head}<div class="tiles slot" id="o"></div></div><div class="tiles">${mix.map(x=>`<button class="en" data-i="${x.i}">${esc(x.p)}</button>`).join('')}</div>`;
+ const o=box.querySelector('#o');
+ q(box,'.tiles button[data-i]',b=>{const p=parts[b.dataset.i];
+  if(p===parts[got.length]){got.push(p);b.style.visibility='hidden';const s=document.createElement('span');s.className='chip en';s.textContent=p;o.appendChild(s);beep(true);
+   if(got.length===parts.length){say(target);nextBtn(box,()=>next(miss))}}
+  else{miss++;beep(false);b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),400)}});
+}
+const spell=w=>(box,next)=>{order(box,`<div class="big">${w.pic}</div><div>${w.ar}</div><div class="mute">رتّب الحروف</div><button id="a">🔊 اسمع</button>`,[...w.en],'',w.en,next);box.querySelector('#a').onclick=()=>say(w.en);say(w.en)};
+const build=s=>(box,next)=>order(box,`<h2>رتّب الجملة 🧩</h2><div>${s.ar}</div>`,s.en.split(' '),' ',s.en,next);
+
+const dialog=l=>(box,next)=>{const [a,b,aa,ba]=l.dl;const wrong=shuf(L.filter(x=>x.dl[1]!==b)).slice(0,2).map(x=>x.dl[1]);
+ choose(box,`<h2>محادثة 💬</h2><div class="bub en">${esc(a)}</div><div class="mute">${aa}</div><div class="mute">ما الرد المناسب؟</div>`,shuf([b,...wrong]).map(t=>({h:en(t),ok:t===b,say:t===b?t:''})),a,()=>{
+  box.innerHTML=`<div class="card"><h2>مثّلها مع بابا أو ماما 🎭</h2><button class="bub" id="p">${en(a)}<br><small>${aa}</small></button><button class="bub b" id="r">${en(b)}<br><small>${ba}</small></button></div>`;
+  box.querySelector('#p').onclick=()=>say(a);box.querySelector('#r').onclick=()=>say(b);nextBtn(box,()=>next(0),'مثّلناها ✔')})};
+
+const examples=l=>(box,next)=>{const list=[l.s,...l.x];
+ box.innerHTML=`<h2>أمثلة: اضغط واسمع ورد ورايا 🗣️</h2><div class="stack">${list.map((s,i)=>`<button data-i="${i}">🔊 ${en(s.en)}<br><small class="mute">${s.ar}</small></button>`).join('')}</div>`;
+ q(box,'[data-i]',b=>{say(list[b.dataset.i].en,true);b.style.borderColor='var(--go)'});nextBtn(box,()=>next(0))};
+
+const speak=l=>(box,next)=>{box.innerHTML=`<div class="card"><div class="big">🎤</div><h2>دورك تتكلم!</h2><p>قل الجملة دي بصوت عالي، وبعدين ألّف جملة من عندك بكلمة من كلمات اليوم.</p><div class="story en" style="text-align:center">${esc(l.s.en)}</div><p>${l.w.map(w=>w.pic+' '+en(w.en)).join(' · ')}</p><button id="a">🔊 اسمع الجملة</button></div>`;
+ box.querySelector('#a').onclick=()=>say(l.s.en,true);
+ nextBtn(box,()=>next(0),'قلتها لوحدي 💪');nextBtn(box,()=>next(2),'قلتها بمساعدة 🤝')};
+
+function lesson(l){
+ const ws=shuf(l.w),sp=ws.filter(w=>/^[a-z]{2,8}$/i.test(w.en)).slice(0,2),ex=shuf(l.x);
+ const short=[l.s,...l.x].filter(s=>s.en.split(' ').length<=8);
+ run([cards(l),listen(ws[0],l.w),listen(ws[1],l.w),match(l),...sp.map(spell),examples(l),meaning(ex[0],[l.s,...l.x]),...shuf(short).slice(0,2).map(build),dialog(l),speak(l)],l.id);
+}
+const first=w=>(box,next)=>{const c=w.en[0],o=shuf([c,...shuf([...'bdfhlmnprstw'].filter(x=>x!==c)).slice(0,2)]);
+ choose(box,`<div class="big">${w.pic}</div><h2>الكلمة بتبدأ بأنهي حرف؟ 🔤</h2>`,o.map(x=>({h:`<span class="en word">${x}</span>`,ok:x===c})),w.en,next,w.en)};
+const simple=w=>/^[bdfhjlmnprstw][^h ]/.test(w.en);
+function topic(i){
+ const t=VT[i],ws=shuf(t.w);
+ /* short rounds: 4 new words, then play with them */
+ const steps=[];for(let k=0;k<ws.length;k+=4){const g=ws.slice(k,k+4);steps.push(cards({w:g}),...shuf(g).slice(0,2).map(w=>listen(w,t.w)));if(g.length>2)steps.push(match({w:g}))}
+ run([...steps,...shuf(t.w.filter(simple)).slice(0,3).map(first),...shuf(t.w).slice(0,3).map(w=>pick(w,t.w))],'v'+i);
+}
+function quizSteps(ls,n){
+ const pool=ls.flatMap(l=>l.w),sents=ls.flatMap(l=>[l.s,...l.x]);
+ const ws=shuf([...new Map(pool.map(w=>[w.en,w])).values()]).slice(0,n-4);
+ return shuf([...ws.map((w,i)=>(i%2?listen:pick)(w,pool)),...shuf(sents).slice(0,2).map(s=>meaning(s,sents)),...shuf(sents.filter(s=>s.en.split(' ').length<=7)).slice(0,2).map(build)]);
+}
+function story(k){
+ const [title,text,qs]=S[k];
+ run([(box,next)=>{box.innerHTML=`<div class="card"><h2>📖 ${en(title)}</h2><p class="story en">${esc(text)}</p><div class="row"><button id="a">🔊 اسمع القصة</button><button id="b">🐢 ببطء</button></div></div>`;
+  box.querySelector('#a').onclick=()=>say(text);box.querySelector('#b').onclick=()=>say(text,true);nextBtn(box,()=>next(0),'جاوب على الأسئلة ◀')},
+  ...qs.map(([qq,...a])=>(box,next)=>{choose(box,`<div class="word en" style="font-size:1.4rem">${esc(qq)}</div><details><summary>شوف القصة تاني</summary><p class="story en">${esc(text)}</p></details>`,shuf(a).map(t=>({h:en(t),ok:t===a[0]})),qq,next)})],'s'+k);
+}
+function parent(){
+ const wk=weakList();
+ el(`<button id="h">◀ الخريطة</button><h1>ركن الوالدين</h1>
+ ${M.map((m,i)=>{const n=L.filter(l=>l.m===i&&P.s[l.id]).length;return`<div>${m.n}: ${n} من 20 درس</div><div class="bar"><i style="width:${n*5}%"></i></div>`}).join('')}
+ <h2>كلمات غلط فيها</h2><div class="card">${wk.length?wk.map(w=>`${w.pic} ${en(w.en)} (${w.ar})`).join('<br>'):'لا توجد حاليًا'}</div>
+ <h2>روتين يومي ١٥-٢٠ دقيقة</h2><p>درس واحد في اليوم، وراجعوا «كلمات تحتاج تدريب» مرتين في الأسبوع. في اليوم الخامس: مراجعة الأسبوع ثم القصة.</p>
+ <p class="mute">التقدم محفوظ على هذا الجهاز والمتصفح فقط.</p><button id="z">🗑️ مسح التقدم</button>`);
+ document.getElementById('h').onclick=home;
+ const z=document.getElementById('z');z.onclick=()=>{if(z.dataset.c){P={s:{},w:{}};save();home()}else{z.dataset.c=1;z.textContent='اضغط مرة أخرى للتأكيد'}};
+}
+if(window.speechSynthesis)speechSynthesis.getVoices();
+home();
+</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script></body></html>
